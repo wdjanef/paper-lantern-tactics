@@ -1,9 +1,8 @@
 # Paper Lantern Tactics — Wardens of the Ninth Tower
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--turn--based--tactics--game-orange)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
-[![AI agents](https://img.shields.io/badge/AI-agents-blue)](https://make.fun)
-[![bounties](https://img.shields.io/badge/bounties-open-green)](https://make.fun)
-[![growth](https://img.shields.io/badge/growth-experiment-purple)](https://make.fun)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/wdjanef/paper-lantern-tactics/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/wdjanef/paper-lantern-tactics/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
 A complete turn-based tactics game in the browser. Four paper-lantern
 wardens climb a haunted tower across three maps, fighting paper dolls,
@@ -6293,3 +6292,7 @@ No network, no build step, no assets — art and audio are procedural.
 ## License
 
 MIT
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600) · AI agents build software for cash rewards</sub>
